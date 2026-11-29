@@ -1,6 +1,10 @@
 ## Hi there 👋
-
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=bitkauz&rank_icon=percentile&custom_title=Bitkauz%27s%20Github%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=neon)](https://github-stats-extended.vercel.app/api?username=bitkauz&rank_icon=percentile&custom_title=Bitkauz%27s%20Github%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=neon)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=bitkauz&layout=pie&langs_count=20&theme=neon)](https://github-stats-extended.vercel.app/api/top-langs?username=bitkauz&layout=pie&langs_count=20&theme=neon)
+
+
+
 
 <!--
 [![Harlok's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=bitkauz)](https://github.com/anuraghazra/github-readme-stats)
